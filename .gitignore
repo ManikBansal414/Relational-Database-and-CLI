@@ -1,0 +1,4 @@
+mahabharat_db
+.env
+*.pyc
+__pycache__/
